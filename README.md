@@ -1,50 +1,54 @@
-# Equilibriumm - Sistema de Consultas Terapêuticas e Psiquiátricas
+[🇧🇷 Leia em Português](README.pt-BR.md)
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge\&logo=go\&logoColor=white)
-![HTMX](https://img.shields.io/badge/HTMX-3366CC?style=for-the-badge\&logo=htmx\&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![templ](https://img.shields.io/badge/templ-222222?style=for-the-badge\&logo=go\&logoColor=white)
+# Equilibriumm — Therapy and Psychiatry Appointment Management System
 
-## Sobre o Projeto
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![HTMX](https://img.shields.io/badge/HTMX-3366CC?style=for-the-badge&logo=htmx&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![templ](https://img.shields.io/badge/templ-222222?style=for-the-badge&logo=go&logoColor=white)
 
-**Equilibriumm** é um sistema web desenvolvido em Go para gerenciamento de consultas entre pacientes, terapeutas e psiquiatras.
+## About the Project
 
-O projeto foi criado com foco em aprendizado, prática de arquitetura web, autenticação, renderização server-side, integração com HTMX, persistência de dados com PostgreSQL e organização de fluxos entre diferentes tipos de usuários.
+**Equilibriumm** is a web application built with Go for managing appointments between patients, therapists, and psychiatrists.
 
-> Este projeto é open source e possui finalidade educacional/portfólio. Não deve ser utilizado em ambiente real de saúde sem validações legais, segurança adequada, conformidade com LGPD e autorização dos órgãos competentes.
+The project was developed to explore web application architecture, authentication, server-side rendering, HTMX integration, PostgreSQL data persistence, and the organization of workflows across different user roles.
 
-## Tecnologias Utilizadas
+> This project is intended for educational and portfolio purposes. It should not be used in real healthcare settings without appropriate legal and regulatory review, adequate security safeguards, compliance with Brazil's General Data Protection Law (LGPD), and any required authorization.
 
-* Go
-* templ
-* HTMX
-* PostgreSQL
-* JWT
-* HTML
-* CSS
-* Jitsi Meet API
+## Technologies Used
 
-## Funcionalidades
+- Go
+- templ
+- HTMX
+- PostgreSQL
+- JWT
+- HTML
+- CSS
+- Jitsi Meet API
 
-- Cadastro e autenticação de usuários.
-- Login utilizando JWT.
-- Perfis distintos para pacientes, terapeutas e psiquiatras.
-- Agendamento de horários disponíveis.
-- Vinculação de pacientes a terapeutas e psiquiatras.
-- Gerenciamento de agendas profissionais.
-- Reserva e cancelamento de consultas.
-- Consultas online por videoconferência utilizando Jitsi Meet.
-- Registro de anotações terapêuticas.
-- Registro de prescrições psiquiátricas.
-- Visualização de pacientes do terapeuta e psiquiatra.
-- Visualização do histórico de consultas.
-- Dashboard personalizado para cada tipo de usuário.
+## Features
 
-## Como Rodar o Projeto
+- User registration and authentication.
+- JWT-based authentication.
+- Separate profiles for patients, therapists, and psychiatrists.
+- Scheduling of available appointment times.
+- Association of patients with therapists and psychiatrists.
+- Professional schedule management.
+- Appointment booking and cancellation.
+- Online consultations via Jitsi Meet video conferencing.
+- Recording of therapeutic notes.
+- Recording of psychiatric prescriptions.
+- Access to patient lists for therapists and psychiatrists.
+- Appointment history.
+- Role-specific dashboards.
+
+## Getting Started
+
+Replace the placeholder repository URL with the actual GitHub repository URL before running these commands.
 
 ```bash
-git clone https://github.com/seu-usuario/seu-repositorio.git
+git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
 cd Equilibriumm
 go mod tidy
 cp .env.example .env
@@ -55,37 +59,37 @@ make migrate
 make dev
 ```
 
-## O que aprendi com este projeto
+## What I Learned
 
-- Estruturação de aplicações web em Go.
-- Renderização server-side utilizando templ.
-- Integração com HTMX para atualizações parciais.
-- Autenticação baseada em JWT.
-- Modelagem de banco de dados relacional com PostgreSQL.
-- Organização de arquitetura em camadas (routes, handlers, services e repositories).
-- Integração de videoconferência utilizando Jitsi Meet API.
+- Structuring web applications in Go.
+- Server-side rendering with templ.
+- Using HTMX for partial page updates.
+- Implementing JWT-based authentication.
+- Relational database modeling with PostgreSQL.
+- Organizing a layered architecture using routes, handlers, services, and repositories.
+- Integrating video conferencing through the Jitsi Meet API.
 
-## Possíveis Melhorias
+## Potential Improvements
 
-* Atualizar dinamicamente o perfil de terapeuta ou psiquiatra quando o paciente agenda um horário.
-* Impedir inconsistências entre data da agenda e data real da consulta, por exemplo: agenda marcada para 10/06/2026, mas consulta finalizada/salva em 09/06/2026.
-* Evitar que o paciente precise atualizar a página para receber corretamente o ID da consulta iniciada pelo terapeuta ou psiquiatra.
-* Adicionar campo de avaliação/rating para terapeutas e psiquiatras.
-* Exibir profissionais melhor avaliados na homepage, como uma seção de “Melhores Ranqueados”.
-* Melhorar a interface visual do sistema no geral.
-* Adicionar funcionalidade para alteração de informações pessoais.
-* Permitir edição/correção de receitas ou registros preenchidos incorretamente durante a consulta.
-* Melhorar validações de formulários.
-* Melhorar responsividade para dispositivos móveis.
-* Criar testes automatizados.
-* Adicionar documentação mais detalhada das rotas e fluxos do sistema.
-* Refinar regras de permissão entre pacientes, terapeutas e psiquiatras.
-* Melhorar tratamento de erros e mensagens para o usuário.
+- Update therapist and psychiatrist profiles dynamically when a patient books an appointment.
+- Prevent inconsistencies between scheduled appointment dates and actual consultation dates, such as an appointment scheduled for June 10, 2026, being completed and saved on June 9, 2026.
+- Eliminate the need for patients to refresh the page to receive the consultation ID when a therapist or psychiatrist starts an appointment.
+- Add a rating system for therapists and psychiatrists.
+- Display top-rated professionals in a dedicated section on the homepage.
+- Improve the overall user interface.
+- Allow users to update their personal information.
+- Allow corrections to prescriptions or consultation records entered incorrectly.
+- Improve form validation.
+- Improve responsiveness on mobile devices.
+- Add automated tests.
+- Provide more detailed documentation of routes and application workflows.
+- Refine access control rules for patients, therapists, and psychiatrists.
+- Improve error handling and user-facing messages.
 
-## Status do Projeto
+## Project Status
 
-Projeto concluído para fins de estudo e portfólio.
+Completed for educational and portfolio purposes. Future improvements are documented above.
 
-## Licença
+## License
 
-Este projeto é open source. A licença pode ser definida posteriormente.
+The source code is publicly available. A license has not yet been specified.
